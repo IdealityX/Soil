@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: wwl_ai
+  ai:
+    deepseek:
+      chat:
+        base-url: https://api.deepseek.com
+        api-key: sk-b28dcedcf21348a1ab39a23b02ce6d34
+        model: deepseek-v4-pro
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: debug
+    com.wwl.ai: debug
