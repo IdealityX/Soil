@@ -5,7 +5,7 @@ spring:
     deepseek:
       chat:
         base-url: https://api.deepseek.com
-        api-key: sk-b28dcedcf21348a1ab39a23b02ce6d34
+        api-key: 
         model: deepseek-v4-pro
 logging:
   level:
